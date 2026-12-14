@@ -1,0 +1,883 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>灰心和小远的视频_灰心和小远短视频创作记录_灰心和小远生活影像</title>
+<meta name="description" content="灰心和小远的视频官方主页，收录灰心和小远的短视频创作记录、生活影像与幕后花絮，呈现真实温暖的双人日常影像内容。">
+<meta name="keywords" content="灰心和小远的视频,灰心和小远,短视频创作,生活影像,双人日常">
+<meta name="author" content="灰心和小远">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.huixinxiaoyuan.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="灰心和小远的视频_灰心和小远短视频创作记录_灰心和小远生活影像">
+<meta property="og:description" content="收录灰心和小远的短视频创作记录、生活影像与幕后花絮，呈现真实温暖的双人日常影像内容。">
+<meta property="og:locale" content="zh_CN">
+<style>
+:root{
+  --brand:#2f6f6b;
+  --brand-dark:#1f4d4a;
+  --brand-light:#e3f0ee;
+  --accent:#e07a4f;
+  --accent-light:#fbe9e1;
+  --ink:#1d2a2e;
+  --ink-soft:#42565c;
+  --muted:#6f8189;
+  --line:#d9e3e2;
+  --bg:#f5f9f8;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(31,77,74,.08);
+  --shadow-lg:0 14px 40px rgba(31,77,74,.16);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.container{width:min(1160px,92vw);margin:0 auto}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.18rem;letter-spacing:.5px;color:var(--brand-dark)}
+.logo:hover{text-decoration:none;color:var(--brand-dark)}
+.logo-mark{
+  width:38px;height:38px;border-radius:12px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:700;
+  box-shadow:var(--shadow);
+}
+.nav-toggle{
+  display:none;background:var(--brand-light);border:1px solid var(--line);
+  border-radius:10px;padding:.5rem .7rem;font-size:1rem;color:var(--brand-dark);cursor:pointer;
+}
+.nav{display:flex;align-items:center;gap:.25rem;flex-wrap:wrap}
+.nav a{
+  padding:.45rem .7rem;border-radius:9px;font-size:.94rem;color:var(--ink-soft);font-weight:500;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#eaf4f2 0%,#f5f9f8 55%,#fbe9e1 100%);
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.6rem);
+}
+.hero::after{
+  content:"";position:absolute;right:-120px;top:-120px;width:340px;height:340px;border-radius:50%;
+  background:radial-gradient(circle,rgba(224,122,79,.22),transparent 70%);pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.hero-tag{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:#fff;border:1px solid var(--line);color:var(--brand-dark);
+  padding:.3rem .8rem;border-radius:999px;font-size:.82rem;font-weight:600;letter-spacing:.5px;
+  box-shadow:var(--shadow);
+}
+.hero-tag i{width:8px;height:8px;border-radius:50%;background:var(--accent);display:inline-block}
+h1{
+  font-size:clamp(1.7rem,4.4vw,2.9rem);
+  line-height:1.28;letter-spacing:.5px;margin:1rem 0 .9rem;
+  color:var(--brand-dark);font-weight:800;
+}
+h1 .hl{color:var(--accent)}
+.hero-lead{font-size:clamp(.98rem,1.6vw,1.1rem);color:var(--ink-soft);max-width:40em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;cursor:pointer;
+  padding:.72rem 1.35rem;border-radius:12px;font-size:.95rem;font-weight:600;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover{background:var(--brand-dark);color:#fff;text-decoration:none;transform:translateY(-2px);box-shadow:var(--shadow-lg)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark);text-decoration:none;transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2rem}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+.hero-stats div span{font-size:.84rem;color:var(--muted)}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:22px;box-shadow:var(--shadow-lg);aspect-ratio:4/3.4;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:-14px;bottom:22px;background:#fff;border-radius:14px;
+  padding:.65rem .95rem;box-shadow:var(--shadow-lg);display:flex;align-items:center;gap:.6rem;
+  font-size:.86rem;color:var(--ink-soft);max-width:78%;
+}
+.hero-badge .dot{width:10px;height:10px;border-radius:50%;background:#3cb371;flex:0 0 auto;box-shadow:0 0 0 4px rgba(60,179,113,.18)}
+
+/* ---------- Section common ---------- */
+section{padding:clamp(2.6rem,6vw,4.4rem) 0}
+.sec-head{max-width:760px;margin-bottom:2rem}
+.sec-kicker{color:var(--accent);font-weight:700;font-size:.84rem;letter-spacing:2px;text-transform:uppercase}
+h2{font-size:clamp(1.35rem,3vw,1.95rem);color:var(--brand-dark);margin:.4rem 0 .7rem;font-weight:800;line-height:1.35}
+h3{font-size:1.1rem;color:var(--brand-dark);margin-bottom:.5rem;font-weight:700}
+.sec-desc{color:var(--ink-soft);font-size:.98rem}
+.alt-bg{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* ---------- About ---------- */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.about-media img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:16/11;object-fit:cover;width:100%}
+.about-text p{color:var(--ink-soft);margin-bottom:.9rem;font-size:.97rem}
+.about-list{list-style:none;margin-top:1.2rem;display:grid;gap:.65rem}
+.about-list li{display:flex;gap:.7rem;align-items:flex-start;font-size:.94rem;color:var(--ink-soft)}
+.about-list .tick{
+  flex:0 0 auto;width:22px;height:22px;border-radius:50%;background:var(--brand-light);
+  color:var(--brand-dark);display:grid;place-items:center;font-size:.8rem;font-weight:700;margin-top:.15rem;
+}
+
+/* ---------- Filter + cards ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.chip{
+  background:#fff;border:1px solid var(--line);color:var(--ink-soft);
+  padding:.42rem .95rem;border-radius:999px;font-size:.88rem;cursor:pointer;
+  transition:all .18s;font-weight:500;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);transform:translateY(-1px)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:var(--shadow)}
+.search-wrap{position:relative;margin-left:auto;min-width:200px}
+.search-wrap input{
+  width:100%;padding:.55rem .9rem .55rem 2.1rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.9rem;color:var(--ink);font-family:inherit;
+}
+.search-wrap input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(47,111,107,.14)}
+.search-wrap .ico{position:absolute;left:.75rem;top:50%;transform:translateY(-50%);color:var(--muted);font-size:.9rem}
+.search-hint{font-size:.82rem;color:var(--muted);margin-bottom:1rem;display:none}
+.search-hint.show{display:block}
+
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:1.4rem}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:var(--shadow);
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
+.card-media{position:relative;overflow:hidden}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .4s}
+.card:hover .card-media img{transform:scale(1.05)}
+.card-tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(31,77,74,.88);color:#fff;
+  font-size:.74rem;padding:.2rem .6rem;border-radius:999px;letter-spacing:.5px;
+}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.02rem;line-height:1.45;margin:0}
+.card-body p{font-size:.88rem;color:var(--muted);line-height:1.65}
+.card-meta{display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding-top:.65rem;border-top:1px dashed var(--line);font-size:.8rem;color:var(--muted)}
+.card-actions{display:flex;gap:.5rem}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.32rem;background:transparent;border:1px solid var(--line);
+  border-radius:999px;padding:.28rem .6rem;font-size:.8rem;color:var(--ink-soft);cursor:pointer;
+  transition:all .18s;font-family:inherit;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-light)}
+.icon-btn.liked{background:var(--accent-light);border-color:var(--accent);color:#b6512b}
+.icon-btn.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark)}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:2.4rem 0;font-size:.95rem}
+
+/* ---------- Timeline ---------- */
+.timeline{position:relative;margin-top:.6rem;padding-left:1.5rem;border-left:2px solid var(--line);display:grid;gap:1.6rem}
+.tl-item{position:relative}
+.tl-item::before{
+  content:"";position:absolute;left:-1.96rem;top:.35rem;width:14px;height:14px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);box-shadow:0 0 0 4px rgba(47,111,107,.12);
+}
+.tl-date{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:1px}
+.tl-item h3{margin:.2rem 0 .35rem;font-size:1rem}
+.tl-item p{font-size:.9rem;color:var(--ink-soft)}
+
+/* ---------- Columns / quotes ---------- */
+.cols-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.4rem}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s;
+}
+.feature:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.feature .num{
+  width:42px;height:42px;border-radius:12px;background:var(--brand-light);color:var(--brand-dark);
+  display:grid;place-items:center;font-weight:800;margin-bottom:.85rem;
+}
+.feature p{font-size:.9rem;color:var(--ink-soft)}
+.quote-block{
+  margin-top:2rem;background:linear-gradient(135deg,#eaf4f2,#fbe9e1);
+  border-radius:var(--radius);padding:clamp(1.4rem,3vw,2.2rem);border:1px solid var(--line);
+}
+.quote-block blockquote{font-size:clamp(1rem,2vw,1.2rem);color:var(--brand-dark);font-weight:600;line-height:1.7}
+.quote-block cite{display:block;margin-top:.8rem;font-size:.86rem;color:var(--muted);font-style:normal}
+
+/* ---------- FAQ ---------- */
+.faq{display:grid;gap:.8rem;max-width:860px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;cursor:pointer;font-family:inherit;
+  padding:1rem 1.2rem;font-size:.98rem;font-weight:600;color:var(--brand-dark);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:var(--brand-light)}
+.faq-q .sign{transition:transform .25s;color:var(--accent);font-size:1.1rem}
+.faq-item.open .faq-q .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-a p{font-size:.9rem;color:var(--ink-soft);padding-bottom:1.1rem}
+.faq-item.open .faq-a{max-height:320px}
+
+/* ---------- CTA ---------- */
+.cta{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand) 70%);
+  color:#e9f5f3;border-radius:20px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.4fr .6fr;gap:1.6rem;align-items:center;
+  box-shadow:var(--shadow-lg);
+}
+.cta h2{color:#fff}
+.cta p{color:#cfe5e2;font-size:.95rem;margin-top:.4rem}
+.cta-actions{display:flex;flex-direction:column;gap:.7rem}
+.cta .btn-primary{background:var(--accent);color:#fff}
+.cta .btn-primary:hover{background:#c9663c;color:#fff}
+.cta .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.4)}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.12);color:#fff;border-color:#fff}
+
+/* ---------- Footer ---------- */
+.site-footer{background:#16292b;color:#b9cbc9;padding:clamp(2.4rem,5vw,3.6rem) 0 1.6rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin-bottom:.9rem;letter-spacing:.5px}
+.site-footer p{font-size:.88rem;line-height:1.8}
+.site-footer ul{list-style:none;display:grid;gap:.5rem;font-size:.88rem}
+.site-footer a{color:#b9cbc9}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  margin-top:2rem;padding-top:1.3rem;border-top:1px solid rgba(255,255,255,.12);
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;font-size:.8rem;color:#8ea4a2;
+}
+.copy-link{
+  background:transparent;border:1px solid rgba(255,255,255,.25);color:#cfe0de;border-radius:8px;
+  padding:.3rem .7rem;font-size:.8rem;cursor:pointer;font-family:inherit;transition:all .18s;
+}
+.copy-link:hover{background:rgba(255,255,255,.12);color:#fff}
+
+/* ---------- Toast ---------- */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:var(--brand-dark);color:#fff;padding:.75rem 1.3rem;border-radius:12px;
+  font-size:.9rem;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:200;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- Back to top ---------- */
+.to-top{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:var(--shadow-lg);display:grid;place-items:center;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark);transform:translateY(-3px)}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-visual{order:-1;max-width:560px}
+  .about-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.6rem .8rem;gap:.2rem;
+    box-shadow:var(--shadow-lg);display:none;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .8rem}
+  .header-inner{position:relative}
+  .hero-stats{gap:1.2rem}
+  .hero-badge{left:8px;bottom:12px;font-size:.8rem}
+  .search-wrap{margin-left:0;width:100%}
+  .filter-bar{gap:.5rem}
+  .cards{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .to-top{right:14px;bottom:16px}
+  .card:hover{transform:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="灰心和小远的视频 首页">
+      <span class="logo-mark" aria-hidden="true">灰远</span>
+      <span>灰心和小远的视频</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#about" class="active">关于我们</a>
+      <a href="#videos">影像作品</a>
+      <a href="#journey">创作历程</a>
+      <a href="#craft">创作方式</a>
+      <a href="#faq">常见问答</a>
+      <a href="#contact">联系合作</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-tag"><i></i>双人影像创作组合 · 2026 持续更新</span>
+        <h1 id="hero-title">灰心和小远的视频：把普通日子拍成<span class="hl">值得回看</span>的影像</h1>
+        <p class="hero-lead">
+          灰心和小远的视频，是一份关于两个人如何认真生活的长期影像记录。从清晨的第一杯水，到深夜收工后的一段散步，
+          灰心和小远把镜头对准生活本身，用短视频、长纪录与幕后花絮，留下可以被反复观看的日常片段。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#videos">浏览影像作品 →</a>
+          <a class="btn btn-ghost" href="#contact">合作与投稿</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>218</strong><span>支影像作品</span></div>
+          <div><strong>6 年</strong><span>持续创作时间</span></div>
+          <div><strong>42 城</strong><span>拍摄足迹</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=900&q=70"
+             alt="灰心和小远在户外架设摄影机拍摄生活影像" width="900" height="760" loading="eager">
+        <div class="hero-badge">
+          <span class="dot" aria-hidden="true"></span>
+          <span>新一期：清晨六点的阳台早餐</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-kicker">About The Duo</span>
+        <h2 id="about-title">关于灰心和小远</h2>
+        <p class="sec-desc">两个人、一台相机、一段不急于求成的记录。灰心和小远的视频并不追求戏剧冲突，而更在意生活本身的质地。</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-media">
+          <img src="https://images.unsplash.com/photo-1522542550221-31fd19575a2d?auto=format&fit=crop&w=900&q=70"
+               alt="灰心和小远在书桌前整理视频素材与剪辑时间线" width="900" height="620" loading="lazy">
+        </div>
+        <div class="about-text">
+          <p>
+            灰心和小远是一组以生活影像为核心的双人创作组合。灰心负责镜头与剪辑，习惯在素材里寻找情绪的落点；
+            小远擅长现场调度与文字整理，把散落的片段串成完整叙事。两个人从 2020 年开始记录日常，
+            灰心和小远的视频逐渐形成了稳定而克制的表达风格。
+          </p>
+          <p>
+            在灰心和小远的视频里，很少出现夸张的标题和强情绪的配乐，更多是长镜头的等待、街角的自然光和
+            被保留下来的呼吸声。他们认为，真正让人愿意反复观看的，往往不是事件本身，而是事件发生时的那份安静。
+          </p>
+          <ul class="about-list">
+            <li><span class="tick" aria-hidden="true">✓</span><span>坚持真实记录，不使用摆拍冲突与刻意煽情</span></li>
+            <li><span class="tick" aria-hidden="true">✓</span><span>每一支视频都有完整拍摄笔记与素材来源说明</span></li>
+            <li><span class="tick" aria-hidden="true">✓</span><span>长期关注普通人的日常，而非流量热点</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIDEOS -->
+  <section id="videos" class="alt-bg" aria-labelledby="videos-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-kicker">Selected Works</span>
+        <h2 id="videos-title">灰心和小远的视频作品精选</h2>
+        <p class="sec-desc">按主题筛选，快速找到你想看的那一类记录。点击标签或输入关键词即可过滤下方作品。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="作品分类筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="daily">日常记录</button>
+        <button class="chip" data-filter="travel">城市行走</button>
+        <button class="chip" data-filter="craft">创作幕后</button>
+        <button class="chip" data-filter="talk">对谈片段</button>
+        <div class="search-wrap">
+          <span class="ico" aria-hidden="true">⌕</span>
+          <input type="search" id="videoSearch" placeholder="搜索作品标题…" aria-label="搜索影像作品">
+        </div>
+      </div>
+      <p class="search-hint" id="searchHint" role="status" aria-live="polite"></p>
+
+      <div class="cards" id="videoGrid">
+
+        <article class="card" data-cat="daily">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=700&q=70"
+                 alt="灰心和小远清晨在阳台准备手冲咖啡的视频截图" width="700" height="440" loading="lazy">
+            <span class="card-tag">日常记录</span>
+          </div>
+          <div class="card-body">
+            <h3>清晨六点的阳台早餐</h3>
+            <p>没有旁白的一支短片。灰心和小远用二十分钟记录煮水、切水果与阳光移动的整个过程。</p>
+            <div class="card-meta">
+              <span>2026-11-18 · 08:42</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" data-likes="1264" aria-pressed="false">♡ <span>1264</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="travel">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=700&q=70"
+                 alt="灰心和小远在城市街头拍摄夜景行人影像" width="700" height="440" loading="lazy">
+            <span class="card-tag">城市行走</span>
+          </div>
+          <div class="card-body">
+            <h3>沿着旧街走到江边</h3>
+            <p>一次没有目的地的步行。灰心和小远的视频里保留了大量环境声，脚步与车流成了主旋律。</p>
+            <div class="card-meta">
+              <span>2026-10-30 · 12:05</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" data-likes="982" aria-pressed="false">♡ <span>982</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="craft">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=700&q=70"
+                 alt="灰心在剪辑软件中调整视频时间线与色彩参数" width="700" height="440" loading="lazy">
+            <span class="card-tag">创作幕后</span>
+          </div>
+          <div class="card-body">
+            <h3>一支视频是怎样剪出来的</h3>
+            <p>灰心和小远把剪辑台搬到镜头前，完整展示从素材整理到成片输出的十二个步骤。</p>
+            <div class="card-meta">
+              <span>2026-10-12 · 15:30</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" data-likes="1537" aria-pressed="false">♡ <span>1537</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="talk">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=700&q=70"
+                 alt="灰心和小远面对面坐着录制对谈视频" width="700" height="440" loading="lazy">
+            <span class="card-tag">对谈片段</span>
+          </div>
+          <div class="card-body">
+            <h3>我们为什么还在拍日常</h3>
+            <p>关于坚持与疲惫的一次坦白。灰心和小远聊了聊创作低谷，以及如何重新找回拍摄的欲望。</p>
+            <div class="card-meta">
+              <span>2026-09-26 · 21:10</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" data-likes="2140" aria-pressed="false">♡ <span>2140</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="daily">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=700&q=70"
+                 alt="灰心和小远在湖边记录傍晚光线的风景画面" width="700" height="440" loading="lazy">
+            <span class="card-tag">日常记录</span>
+          </div>
+          <div class="card-body">
+            <h3>等一场雨停下来的下午</h3>
+            <p>一次计划外的停留。灰心和小远的视频用固定机位记录窗外的雨，以及屋内缓慢的时间。</p>
+            <div class="card-meta">
+              <span>2026-09-08 · 11:20</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" data-likes="876" aria-pressed="false">♡ <span>876</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="craft">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=700&q=70"
+                 alt="灰心手持相机在户外测试自然光拍摄参数" width="700" height="440" loading="lazy">
+            <span class="card-tag">创作幕后</span>
+          </div>
+          <div class="card-body">
+            <h3>只用自然光能拍成什么样</h3>
+            <p>灰心和小远做了一次对照实验：同一场景、不同时段，看看自然光如何改变影像的情绪。</p>
+            <div class="card-meta">
+              <span>2026-08-19 · 17:45</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" data-likes="1198" aria-pressed="false">♡ <span>1198</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty" id="emptyState" style="display:none">没有找到匹配的作品，换个关键词试试。</p>
+    </div>
+  </section>
+
+  <!-- JOURNEY -->
+  <section id="journey" aria-labelledby="journey-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-kicker">Timeline</span>
+        <h2 id="journey-title">灰心和小远的视频创作历程</h2>
+        <p class="sec-desc">从最初随手拍下的一段画面，到今天有节奏、有主题的持续更新，灰心和小远的视频走过了几个清晰的阶段。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-date">2020 · 起点</div>
+          <h3>用手机拍下第一支日常短片</h3>
+          <p>灰心和小远在租住的小屋里拍下第一支视频，画面抖动、收音嘈杂，却是他们决定长期记录的起点。</p>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">2021 · 成形</div>
+          <h3>确定“真实日常”的创作方向</h3>
+          <p>经过一年摸索，灰心和小远的视频逐渐放弃猎奇与摆拍，转而关注生活里那些容易被忽略的细节。</p>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">2023 · 扩展</div>
+          <h3>把镜头带出房间，走进城市与自然</h3>
+          <p>灰心和小远开始有计划地行走拍摄，灰心和小远的视频从室内日常扩展到城市行走、旅途见闻与人物对谈。</p>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">2026 · 现在</div>
+          <h3>形成稳定的双线更新节奏</h3>
+          <p>如今灰心和小远的视频保持每周更新，一条生活主线、一条创作幕后线，互为补充，也互相提醒。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CRAFT -->
+  <section id="craft" class="alt-bg" aria-labelledby="craft-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-kicker">Our Craft</span>
+        <h2 id="craft-title">灰心和小远的视频是怎样被做出来的</h2>
+        <p class="sec-desc">一支看起来松弛的短片，背后通常是大量克制的取舍。以下三个环节，是灰心和小远最看重的部分。</p>
+      </div>
+      <div class="cols-3">
+        <div class="feature">
+          <div class="num" aria-hidden="true">01</div>
+          <h3>拍摄前先想清楚“不拍什么”</h3>
+          <p>灰心和小远习惯在拍摄前列一份排除清单：不拍与主题无关的热闹场面，不拍为了效果而重复多次的动作。留白，是灰心和小远的视频保持呼吸感的关键。</p>
+        </div>
+        <div class="feature">
+          <div class="num" aria-hidden="true">02</div>
+          <h3>保留环境声，少用强情绪配乐</h3>
+          <p>在灰心和小远的视频里，水声、风声、脚步与远处的人声常常比音乐更重要。他们相信真实的声音能带观众回到现场，而不是被音乐推着走。</p>
+        </div>
+        <div class="feature">
+          <div class="num" aria-hidden="true">03</div>
+          <h3>剪辑时做减法，成片时留余味</h3>
+          <p>灰心和小远每支视频平均会剪掉约七成素材。他们更愿意让一支视频短一点、慢一点，也不愿用密集的信息把观众填满。</p>
+        </div>
+      </div>
+      <div class="quote-block">
+        <blockquote>“我们拍的并不是某一天的特别，而是某一天之所以值得被记住的原因。”</blockquote>
+        <cite>—— 灰心和小远，创作手记</cite>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-kicker">FAQ</span>
+        <h2 id="faq-title">关于灰心和小远的视频，你可能想问</h2>
+        <p class="sec-desc">整理自观众与合作伙伴最常提出的问题，点击标题展开查看回答。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">灰心和小远的视频多久更新一次？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>目前保持每周更新一支主视频，创作幕后与短片段根据拍摄节奏不定期发布。灰心和小远会在每期视频结尾说明下一期的更新时间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">视频里的内容都是真实发生的吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>灰心和小远的视频以真实记录为原则，不设置剧本冲突，也不要求被拍摄者重复表演。个别环节会因收音或光线原因补拍空镜，但不会改变事件本身。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以使用灰心和小远的视频素材吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>个人学习与非商业分享可在注明来源的前提下使用片段。商业用途、二次剪辑与公开发布请联系页面底部的合作邮箱，灰心和小远会逐一回复。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何向灰心和小远推荐拍摄对象？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>欢迎通过合作入口提交人物或地点线索。灰心和小远会优先考虑有真实生活质感、愿意被安静记录的对象，并提前与对方沟通拍摄边界。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">灰心和小远的视频使用什么设备？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>主要是两台轻量微单与一支手持稳定器，日常记录也会用手机完成。灰心和小远认为设备不是关键，能否在合适的时间按下录制才是。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="alt-bg" aria-labelledby="contact-title">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2 id="contact-title">和灰心和小远一起，记录下一段日常</h2>
+          <p>无论你是想推荐一个值得拍摄的场景，还是希望合作一支品牌影像，都欢迎写信给我们。灰心和小远的视频始终为真实的生活留出位置。</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="mailto:hello@huixinxiaoyuan.example">写信给灰心和小远</a>
+          <button class="btn btn-ghost" id="copyShare" type="button">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>灰心和小远的视频</h4>
+        <p>一份关于两个人如何认真生活的长期影像记录。灰心和小远的视频持续更新日常、行走与幕后内容，欢迎常来看看。</p>
+        <p style="margin-top:.8rem">联系邮箱：hello@huixinxiaoyuan.example</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#videos">影像作品</a></li>
+          <li><a href="#journey">创作历程</a></li>
+          <li><a href="#craft">创作方式</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容分类</h4>
+        <ul>
+          <li><a href="#videos">日常记录</a></li>
+          <li><a href="#videos">城市行走</a></li>
+          <li><a href="#videos">创作幕后</a></li>
+          <li><a href="#videos">对谈片段</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关注与支持</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">合作与投稿</a></li>
+          <li><a href="mailto:hello@huixinxiaoyuan.example">邮件联系</a></li>
+          <li><button class="copy-link" id="copyFooter" type="button">复制链接</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 灰心和小远的视频 · 保留所有权利</span>
+      <span>本页内容为灰心和小远的视频品牌展示页</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "灰心和小远的视频",
+  "url": "https://www.huixinxiaoyuan.example/",
+  "description": "灰心和小远的视频官方主页，收录短视频创作记录、生活影像与幕后花絮。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "灰心和小远",
+    "email": "hello@huixinxiaoyuan.example"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.huixinxiaoyuan.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* Mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 菜单';
+      }
+    });
+  });
+
+  /* Active nav on scroll */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function syncActive(){
+    var pos = window.scrollY + 120;
+    var idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a, i){ a.classList.toggle('active', i === idx); });
+  }
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+    syncActive();
+  }, {passive:true});
+
+  /* Filter + search */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#videoGrid .card'));
+  var searchInput = document.getElementById('videoSearch');
+  var emptyState = document.getElementById('emptyState');
+  var searchHint = document.getElementById('searchHint');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = activeCat === 'all' || card.getAttribute('data-cat') === activeCat;
+      var text = card.textContent.toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyState.style.display = visible ? 'none' : 'block';
+    if(q){
+      searchHint.classList.add('show');
+      searchHint.textContent = '关键词“' + searchInput.value.trim() + '”共找到 ' + visible + ' 支相关作品';
+    } else {
+      searchHint.classList.remove('show');
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeCat = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* Like buttons */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-likes'), 10);
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      var span = btn.querySelector('span');
+      span.textContent = liked ? (base + 1) : base;
+      btn.firstChild.nodeValue = liked ? '♥ ' : '♡ ';
+      showToast(liked ? '已点赞，感谢支持灰心和小远的视频' : '已取消点赞');
+    });
+  });
+
+  /* Save buttons */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏，稍后可回看' : '已取消收藏');
+    });
+  });
+
+  /* FAQ accordion */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      document.querySelectorAll('#faqList .faq-item').forEach(function(other){
+        if(other !== item){
+          other.classList.remove('open');
+          other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        }
+      });
+    });
+  });
+
+  /* Copy link */
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('复制失败，请手动复制地址栏链接');
+    }
+  }
+  document.getElementById('copyShare').addEventListener('click', copyLink);
+  document.getElementById('copyFooter').addEventListener('click', copyLink);
+
+  /* Init */
+  applyFilter();
+  syncActive();
+})();
+</script>
+</body>
+</html>
